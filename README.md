@@ -52,9 +52,9 @@ python -m http.server 8000
 
 ## 2) 整形済みデータ
 
-- `data/mhlw_ec_pharmacies_cleaned_2026-12-02.xlsx`
-- `data/mhlw_ec_pharmacies_cleaned_2026-12-02.csv`（UTF-8 BOM）
-- `data/data_2026-12-02.json`（Web/LINE Bot用）
+- `data/mhlw_ec_pharmacies_cleaned_2027-01-01.xlsx`
+- `data/mhlw_ec_pharmacies_cleaned_2027-01-01.csv`（UTF-8 BOM）
+- `data/data_2027-01-01.json`（Web/LINE Bot用）
 
 追加した列（例）:
 - `市区町村_推定`：住所文字列から市区町村相当を推定（完璧ではありません）
